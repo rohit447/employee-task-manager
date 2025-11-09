@@ -28,3 +28,4 @@ _A Full-Stack Project built with Spring Boot (Backend) and Angular 20 (Frontend)
    spring.datasource.username=root
    spring.datasource.password=yourpassword
    spring.jpa.hibernate.ddl-auto=update
+# EmployeeTask
